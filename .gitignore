@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# React dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Frontend build output copied into Spring
+src/main/resources/static/
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs and secrets
+*.log
+.env
