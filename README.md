@@ -1,4 +1,4 @@
-[![CI](https://github.com/vinayA5-nothing/incident-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/vinayA5-nothing/incident-analyzer/actions/workflows/ci.yml)
+[![CI](https://github.com/vinayA5-nothing/Incident-Analyser/actions/workflows/ci.yml/badge.svg)](https://github.com/vinayA5-nothing/Incident-Analyser/actions/workflows/ci.yml)
 
 # Incident Analyzer
 
